@@ -15,7 +15,7 @@ This page lists all the commands and permissions available in the Storage plugin
 | `/storage convert` | Open material conversion GUI | `storage.convert` |
 | `/storage craft` | Open crafting GUI | `storage.craft.use` |
 | `/storage view <player>` | View another player's storage | `storage.view` |
-| `/storage transfer <player> <material>` | Transfer material to another player | `storage.transfer.use` |
+| `/storage transfer <player> <material> [amount\|all]` | Transfer material to another player | `storage.transfer.use` |
 | `/storage transfer multi <player>` | Open multi-transfer GUI | `storage.transfer.multi` |
 | `/storage transfer log [player] [page]` | View transfer history | `storage.transfer.log` (own), `storage.transfer.log.others` (others) |
 | `/storage deposit <item> [amount\|all]` | Deposit items from inventory into Storage | `storage.deposit` |
@@ -46,7 +46,7 @@ This page lists all the commands and permissions available in the Storage plugin
 | `/mythicstorage toggle` | Toggle auto-pickup for Mythic items | `storage.mythicstorage.toggle` |
 | `/mythicstorage groundstore` | Toggle MythicStorage ground-store mode | `storage.mythicstorage.groundstore` |
 | `/mythicstorage view <player>` | View a player's MythicStorage | `storage.mythicstorage.view` |
-| `/mythicstorage transfer <player> <item>`| Transfer a MythicMobs item | `storage.mythicstorage.transfer` |
+| `/mythicstorage transfer <player> <item> [amount\|all]`| Transfer a MythicMobs item | `storage.mythicstorage.transfer` |
 | `/mythicstorage transfer multi <player>` | Open multi-transfer GUI for Mythic items | `storage.mythicstorage.transfer.multi` |
 | `/mythicstorage transfer log [page]` | View your Mythic transfer logs | `storage.mythicstorage.transfer.log` |
 | `/mythicstorage transfer log <player> <page>` | View other player's Mythic transfer logs | `storage.mythicstorage.transfer.log.others` |
@@ -68,7 +68,9 @@ This page lists all the commands and permissions available in the Storage plugin
 | `/cropstorage` | Open CropStorage GUI | `storage.cropstorage.use` |
 | `/cropstorage toggle` | Toggle auto-pickup for crops | `storage.cropstorage.toggle` |
 | `/cropstorage groundstore` | Toggle CropStorage ground-store mode | `storage.cropstorage.groundstore` |
-| `/cropstorage status` | Show CropStorage status | `storage.cropstorage.use` |
+| `/cropstorage transfer <item> <player> [amount\|all]` | Transfer a crop item | `storage.cropstorage.transfer.use` |
+| `/cropstorage transfer multi <player>` | Open multi-transfer GUI for crop items | `storage.cropstorage.transfer.multi` |
+| `/cropstorage transfer log [player] [page]` | View crop transfer history | `storage.cropstorage.transfer.log` (own), `storage.cropstorage.transfer.log.others` (others) |
 | `/cropstorage deposit <item> [amount\|all]` | Deposit crops from inventory | `storage.cropstorage.use` |
 | `/cropstorage withdraw <item> [amount\|all]` | Withdraw crops to inventory | `storage.cropstorage.use` |
 | `/cropstorage sell <item> [amount\|all]` | Sell crops for money | `storage.cropstorage.use` |

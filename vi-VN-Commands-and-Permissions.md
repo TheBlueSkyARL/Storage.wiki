@@ -15,7 +15,7 @@ Dưới đây là một danh sách hoàn chỉnh tất cả các Lệnh và Quy�
 | `/storage convert` | Mở GUI chuyển đổi khoáng sản (Ingot ↔ Block) | `storage.convert` |
 | `/storage craft` | Mở GUI Chế Tạo                               | `storage.craft.use` |
 | `/storage view <người_chơi>` | Xem kho của người chơi khác                  | `storage.view` |
-| `/storage transfer <người_chơi> <vật_liệu>` | Chuyển tài nguyên cho người khác             | `storage.transfer.use` |
+| `/storage transfer <người_chơi> <vật_liệu> [amount\|all]` | Chuyển tài nguyên cho người khác             | `storage.transfer.use` |
 | `/storage transfer multi <người_chơi>` | Chuyển nhiều tài nguyên cho người chơi khác  | `storage.transfer.multi` |
 | `/storage transfer log [player] [page]` | Xem lịch sử Chuyển/Nhận                      | `storage.transfer.log` |
 | `/storage deposit <item> [amount\|all]` | Gửi vật phẩm từ túi đồ vào Storage           | `storage.deposit` |
@@ -70,7 +70,7 @@ Dưới đây là một danh sách hoàn chỉnh tất cả các Lệnh và Quy�
 | `/mythicstorage toggle` | Bật/Tắt nhặt tự động                                                          | `storage.mythicstorage.toggle` |
 | `/mythicstorage groundstore` | Bật/Tắt nhặt đồ dưới đất                                                      | `storage.mythicstorage.groundstore` |
 | `/mythicstorage view <player>` | Xem kho mythic của người chơi                                                 | `storage.mythicstorage.view` |
-| `/mythicstorage transfer <player> <item>` | Chuyển vật phẩm cho người chơi khác                                           | `storage.mythicstorage.transfer` |
+| `/mythicstorage transfer <player> <item> [amount\|all]` | Chuyển vật phẩm cho người chơi khác                                           | `storage.mythicstorage.transfer` |
 | `/mythicstorage transfer multi <player>` | Chuyển nhiều tài nguyên cho người chơi khác                                   | `storage.mythicstorage.transfer.multi` |
 | `/mythicstorage transfer log [page]` | Xem nhật ký chuyển hàng Mythic                                                | `storage.mythicstorage.transfer.log` |
 | `/mythicstorage transfer log <player> <page>` | Xem lịch sử Chuyển/Nhận                                                       | `storage.mythicstorage.transfer.log.others` |
@@ -92,7 +92,9 @@ Dưới đây là một danh sách hoàn chỉnh tất cả các Lệnh và Quy�
 | `/cropstorage help` | Trợ giúp lệnh CropStorage                                                     | `storage.cropstorage.use` |
 | `/cropstorage toggle` | Bật/Tắt tự động nhặt nông sản                                                 | `storage.cropstorage.toggle` |
 | `/cropstorage groundstore` | Bật/Tắt nhặt nông sản dưới đất                                                | `storage.cropstorage.groundstore` |
-| `/cropstorage status` | Xem trạng thái CropStorage                                                    | `storage.cropstorage.use` |
+| `/cropstorage transfer <item> <player> [amount\|all]` | Chuyển nông sản cho người chơi khác                                           | `storage.cropstorage.transfer.use` |
+| `/cropstorage transfer multi <player>` | Chuyển nhiều nông sản cho người chơi khác                                     | `storage.cropstorage.transfer.multi` |
+| `/cropstorage transfer log [player] [page]` | Xem lịch sử Chuyển/Nhận                                                       | `storage.cropstorage.transfer.log` (own), `storage.cropstorage.transfer.log.others` (others) |
 | `/cropstorage deposit <item> [amount\|all]` | Gửi nông sản từ túi đồ vào CropStorage                                        | `storage.cropstorage.use` |
 | `/cropstorage withdraw <item> [amount\|all]` | Rút nông sản từ CropStorage ra túi đồ                                         | `storage.cropstorage.use` |
 | `/cropstorage sell <item> [amount\|all]` | Bán nông sản từ CropStorage                                                   | `storage.cropstorage.use` |
