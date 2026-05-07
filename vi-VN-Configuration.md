@@ -7,6 +7,7 @@ Plugin Storage sử dụng nhiều file cấu hình trong thư mục `plugins/St
 - `mythicstorage.yml`: Giống với Storage, nhưng khác là tùy chỉnh vật phẩm MythicMobs.
 - `cropstorage.yml`: Giống với Storage, nhưng khác là tùy chỉnh các vật phẩm nông sản.
 - `crafting.yml`: Cầu hình tùy chỉnh hệ thống chế tạo.
+- `friendstorage.yml`: Cấu hình Friend Storage (kết bạn, request, mở kho bạn bè).
 - `message.yml`: Toàn bộ tin nhắn hiển thị của plugin có thể dịch tại đây.
 - `events.yml`: Cấu hình và lịch chạy event toàn server.
 - `enchants.yml`: Cấu hình custom enchant.
@@ -162,3 +163,32 @@ events:
 ```
 
 Bằng cách tinh chỉnh các cấu hình này, bạn có thể tuỳ biến Storage để phù hợp chính xác và phù hợp với gameplay của server.
+
+---
+
+## Friend Storage (`friendstorage.yml`)
+
+Điều khiển hệ thống Friend Storage: gửi request kết bạn, giới hạn bạn bè và mở kho bạn bè.
+
+```yaml
+settings:
+  enabled: true
+  mutual_access_on_accept: true
+  allow_offline_access: false
+  max_friends_default: 10
+  request_expire_seconds: 300
+  notify_on_join: true
+  log_actions: true
+
+  auto_clean:
+    enabled: true
+    interval_seconds: 600
+```
+
+### Giải thích nhanh
+- **`settings.enabled`**: bật/tắt toàn bộ Friend Storage.
+- **`settings.allow_offline_access`**: nếu `true`, cho phép dùng `/storage friends deposit` và `/storage friends withdraw` khi chủ kho offline.
+- **`settings.max_friends_default`**: giới hạn bạn bè mặc định. Có thể override bằng permission `storage.friends.max.<n>`.
+- **`settings.request_expire_seconds`**: thời gian hết hạn request. `0` = không bao giờ hết hạn.
+- **`settings.notify_on_join`**: vào server sẽ thông báo nếu có request đang chờ.
+- **`settings.auto_clean.*`**: tự động dọn request hết hạn định kỳ.

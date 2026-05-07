@@ -49,6 +49,18 @@ Make sure you have PlaceholderAPI installed and initialized!
 
 ---
 
+## Friend Storage Placeholders
+
+| Placeholder | Description | Example Output |
+|-------------|-------------|----------------|
+| `%storage_friends_count%` | Number of friends the player has | `5` |
+| `%storage_friends_max%` | Max friends limit (permissions: `storage.friends.max.<n>`, fallback to config) | `10` |
+| `%storage_friends_pending%` | Pending friend request count (incoming) | `2` |
+| `%storage_is_friend_<player>%` | Check if `<player>` is a friend (`true`/`false`, supports offline players who have joined before) | `true` |
+| `%storage_is_friend_icon_<player>%` | Icon version of friend check (configurable via `message.yml` keys `friends.icon.yes/no`) | `✔` |
+
+---
+
 ## MythicMobs Storage Placeholders
 
 *(Replace `<item>` with the internal MythicMobs item ID, e.g., `crown`)*

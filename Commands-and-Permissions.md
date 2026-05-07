@@ -22,6 +22,28 @@ This page lists all the commands and permissions available in the Storage plugin
 | `/storage withdraw <item> [amount\|all]` | Withdraw items from Storage into inventory | `storage.withdraw` |
 | `/storage sell <item> [amount\|all]` | Sell items from Storage for money | `storage.sell` |
 
+## Friend Storage
+
+### User Commands
+| Command | Description | Permission |
+|---------|-------------|------------|
+| `/storage friends` | Show Friend Storage help | `storage.friends.use` |
+| `/storage friends add <player>` | Send a friend request (supports offline players who have joined before) | `storage.friends.add` |
+| `/storage friends accept <player>` | Accept a friend request | `storage.friends.accept` |
+| `/storage friends deny <player>` | Deny a friend request | `storage.friends.deny` |
+| `/storage friends remove <player>` | Remove a friend | `storage.friends.remove` |
+| `/storage friends list` | View your friends + pending friend requests | `storage.friends.list` |
+| `/storage friends deposit <player> <type> <item> [amount|all] [hand]` | Deposit items into a friend's storage (from own storage or hand inventory) | `storage.friends.use` |
+| `/storage friends withdraw <player> <type> <item> [amount|all]` | Withdraw items from a friend's storage | `storage.friends.use` |
+| `/storage friends history [page]` | View actions others did on your storage | `storage.friends.use` |
+| `/storage friends history mine [page]` | View actions you did on friends' storage | `storage.friends.use` |
+| `/storage friends settings <type> <allow|deny> [deposit|withdraw|access|all]` | Manage friend access permissions | `storage.friends.use` |
+
+### Friend Limit Permission
+| Permission | Description |
+|------------|-------------|
+| `storage.friends.max.<n>` | Direct numeric friend limit (e.g., `storage.friends.max.25`) |
+
 ### Admin Commands
 | Command | Description | Permission |
 |---------|-------------|------------|

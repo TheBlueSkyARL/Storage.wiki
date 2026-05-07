@@ -7,6 +7,7 @@ The Storage plugin uses several configuration files found in the `plugins/Storag
 - `mythicstorage.yml`: Configuration for the MythicMobs integration.
 - `cropstorage.yml`: Configuration for Crop auto pickup and storage.
 - `crafting.yml`: UI and default patterns for the Crafting GUI.
+- `friendstorage.yml`: Configuration for Friend Storage (friends, requests, shared access).
 - `message.yml`: Every message displayed by the plugin can be translated here.
 - `events.yml`: Configuration and schedules for server-wide events.
 - `enchants.yml`: Custom enchantment settings and costs.
@@ -162,3 +163,38 @@ events:
 ```
 
 By tweaking these configurations, you can fully mold the Storage plugin to your server's exact economy!
+
+---
+
+## Friend Storage (`friendstorage.yml`)
+
+Controls the Friend Storage feature: friend requests, limits, and shared storage access.
+
+```yaml
+settings:
+  enabled: true
+  mutual_access_on_accept: true
+  allow_offline_access: false
+  max_friends_default: 10
+  request_expire_seconds: 300
+  notify_on_join: true
+  log_actions: true
+
+  auto_clean:
+    enabled: true
+    interval_seconds: 600
+```
+
+### Key options
+- **`settings.enabled`**
+  - Enables/disables the feature.
+- **`settings.allow_offline_access`**
+  - If `true`, players can use `/storage friends deposit` and `/storage friends withdraw` even if the owner is offline.
+- **`settings.max_friends_default`**
+  - Default friend limit. Can be overridden via permission `storage.friends.max.<n>`.
+- **`settings.request_expire_seconds`**
+  - Friend request expiration time. `0` means never expires.
+- **`settings.notify_on_join`**
+  - If enabled, players will be notified when they have pending friend requests upon joining.
+- **`settings.auto_clean.*`**
+  - Periodically removes expired friend requests from the database.

@@ -49,6 +49,18 @@ Hãy đảm bảo server của bạn đã cài PlaceholderAPI và đã load expa
 
 ---
 
+## Placeholder Friend Storage
+
+| Placeholder | Mô tả | Ví dụ output |
+|-------------|------|--------------|
+| `%storage_friends_count%` | Số lượng bạn bè hiện tại | `5` |
+| `%storage_friends_max%` | Giới hạn bạn bè tối đa (permission: `storage.friends.max.<n>`, fallback config) | `10` |
+| `%storage_friends_pending%` | Số request kết bạn đang chờ (incoming) | `2` |
+| `%storage_is_friend_<player>%` | Kiểm tra `<player>` có phải bạn bè không (`true/false`, hỗ trợ offline đã từng vào server) | `true` |
+| `%storage_is_friend_icon_<player>%` | Ký hiệu icon cho friend check (cấu hình từ `message.yml` keys `friends.icon.yes/no`) | `✔` |
+
+---
+
 ## Placeholder Kho MythicMobs (MythicStorage)
 
 *(Thay `<item>` bằng MythicMobs item ID nội bộ, ví dụ `crown`)*

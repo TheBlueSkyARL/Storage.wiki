@@ -22,6 +22,26 @@ Dưới đây là một danh sách hoàn chỉnh tất cả các Lệnh và Quy�
 | `/storage withdraw <item> [amount\|all]` | Rút vật phẩm từ Storage ra túi đồ            | `storage.withdraw` |
 | `/storage sell <item> [amount\|all]` | Bán vật phẩm từ Storage                      | `storage.sell` |
 
+### Lệnh Friend Storage (Kết bạn & Mở kho bạn bè)
+| Lệnh | Mô tả | Quyền Yêu Cầu |
+|------|------|---------------|
+| `/storage friends` | Hiển thị hướng dẫn Friend Storage | `storage.friends.use` |
+| `/storage friends add <người_chơi>` | Gửi lời mời kết bạn (hỗ trợ người chơi offline đã từng vào server) | `storage.friends.add` |
+| `/storage friends accept <người_chơi>` | Chấp nhận lời mời kết bạn | `storage.friends.accept` |
+| `/storage friends deny <người_chơi>` | Từ chối lời mời kết bạn | `storage.friends.deny` |
+| `/storage friends remove <người_chơi>` | Xóa bạn bè | `storage.friends.remove` |
+| `/storage friends list` | Xem danh sách bạn bè và request đang chờ | `storage.friends.list` |
+| `/storage friends deposit <người_chơi> <type> <item> [amount|all] [hand]` | Gửi vật phẩm vào kho bạn bè (từ kho của mình hoặc túi đồ) | `storage.friends.use` |
+| `/storage friends withdraw <người_chơi> <type> <item> [amount|all]` | Rút vật phẩm từ kho bạn bè | `storage.friends.use` |
+| `/storage friends history [page]` | Xem lịch sử người khác thao tác trên kho của bạn | `storage.friends.use` |
+| `/storage friends history mine [page]` | Xem lịch sử bạn thao tác trên kho của bạn bè | `storage.friends.use` |
+| `/storage friends settings <type> <allow|deny> [deposit|withdraw|access|all]` | Cài đặt quyền hạn cho bạn bè | `storage.friends.use` |
+
+### Permission giới hạn số bạn bè
+| Permission | Mô tả |
+|------------|------|
+| `storage.friends.max.<n>` | Giới hạn số bạn bè (ví dụ: `storage.friends.max.25`) |
+
 ### Lệnh Admin (Admin Commands)
 | Lệnh                                             | Mô tả                                           | Quyền Yêu Cầu (Permission) |
 |-----------------------------------------------------|-------------------------------------------------|------------|
