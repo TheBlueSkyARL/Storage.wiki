@@ -40,10 +40,23 @@ Một tính năng chế tạo tùy chỉnh chuyên dụng sử dụng trực ti�
 Tổ chức các sự kiện tự động trên toàn máy chủ ngay từ plugin.
 - **Thi Đào Mỏ (Mining Contests)**: Thi đua đào nhiều khối nhất trong khoảng thời gian giới hạn.
 - **Nhân Đôi Tài Nguyên (Double Drop Events)**: Nhân số lượng khoáng sản nhận được trên toàn máy chủ.
-- **Sự Kiện Cộng Đồng (Community Events)**: Làm việc cùng nhau hướng tới một mục tiêu đào mỏ chung.
+- **Sự Kiện Cộng Đồng (Community Events)**: Làm việc cùng nhau hướng tới một mục tiêu chung.
+
+### 7. Hệ Thống Bạn Bè (Friends System)
+Một tính năng cho phép bạn và bạn bè của bạn có thể tương tác kho ảo lẫn nhau mà không cần thông qua cơ chế
+`Transfer`. Với tính năng này bạn có thể
+- Tương tác rút/gửi vật phẩm vào kho ảo bạn bè của bạn và ngược lại 
+- Quản lí quyền hạn cho phép rút/gửi
+- Hỗ trợ cả 3 kho ảo Storage/MythicStorage/CropStorage
+
+### 8. Hệ thống chuyển giao tài nguyên (Transfer)
+Tính năng cho phép bạn có thể chuyển tài nguyên của mình cho người khác
+- Hỗ trợ 2 chế độ: Chuyển 1 tài nguyên và Chuyển nhiều tài nguyên cùng lúc
+- Lịch sử chuyển giao tài nguyên
+
 
 ## Yêu Cầu
-- **Phiên Bản Minecraft**: 1.8.x - 1.21.x
+- **Phiên Bản Minecraft**: 1.8.x - 26.1.2
 - **Hỗ Trợ Folia**
 - **Soft Dependencies**: PlaceholderAPI, WorldGuard, MythicMobs, LuckPerms, MMOItems, MythicLib, PlayerPoints, Vault.
 
@@ -59,4 +72,5 @@ Tổ chức các sự kiện tự động trên toàn máy chủ ngay từ plugi
 - **[Developer API](/Storage.wiki/vi-VN-Developer-API.md)**
 
 ---
-> *Được phát triển bởi VoChiDanh và làm lại hoàn toàn bởi TheBlueSkyARL*
+> *Được phát triển bởi VoChiDanh và đươc viết lại + phân phối bởi TheBlueSkyARL*  
+> Giấy phép: MIT

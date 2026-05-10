@@ -22,28 +22,6 @@ This page lists all the commands and permissions available in the Storage plugin
 | `/storage withdraw <item> [amount\|all]` | Withdraw items from Storage into inventory | `storage.withdraw` |
 | `/storage sell <item> [amount\|all]` | Sell items from Storage for money | `storage.sell` |
 
-## Friend Storage
-
-### User Commands
-| Command | Description | Permission |
-|---------|-------------|------------|
-| `/storage friends` | Show Friend Storage help | `storage.friends.use` |
-| `/storage friends add <player>` | Send a friend request (supports offline players who have joined before) | `storage.friends.add` |
-| `/storage friends accept <player>` | Accept a friend request | `storage.friends.accept` |
-| `/storage friends deny <player>` | Deny a friend request | `storage.friends.deny` |
-| `/storage friends remove <player>` | Remove a friend | `storage.friends.remove` |
-| `/storage friends list` | View your friends + pending friend requests | `storage.friends.list` |
-| `/storage friends deposit <player> <type> <item> [amount|all] [hand]` | Deposit items into a friend's storage (from own storage or hand inventory) | `storage.friends.use` |
-| `/storage friends withdraw <player> <type> <item> [amount|all]` | Withdraw items from a friend's storage | `storage.friends.use` |
-| `/storage friends history [page]` | View actions others did on your storage | `storage.friends.use` |
-| `/storage friends history mine [page]` | View actions you did on friends' storage | `storage.friends.use` |
-| `/storage friends settings <type> <allow|deny> [deposit|withdraw|access|all]` | Manage friend access permissions | `storage.friends.use` |
-
-### Friend Limit Permission
-| Permission | Description |
-|------------|-------------|
-| `storage.friends.max.<n>` | Direct numeric friend limit (e.g., `storage.friends.max.25`) |
-
 ### Admin Commands
 | Command | Description | Permission |
 |---------|-------------|------------|
@@ -58,6 +36,28 @@ This page lists all the commands and permissions available in the Storage plugin
 | `/storage reset <material\|all> [player]` | Reset storage materials for players | `storage.admin.reset` |
 | `/storage crafteditor` | Open crafting editor GUI | `storage.craft.admin` |
 | `/storage crafteditor import` | Import held item to a recipe | `storage.craft.admin` |
+
+## Friend Storage
+
+### User Commands
+| Command | Description | Permission |
+|---------|-------------|------------|
+| `/storage friends` | Show Friend Storage help | `storage.friends.use` |
+| `/storage friends add <player>` | Send a friend request (supports offline players who have joined before) | `storage.friends.add` |
+| `/storage friends accept <player>` | Accept a friend request | `storage.friends.accept` |
+| `/storage friends deny <player>` | Deny a friend request | `storage.friends.deny` |
+| `/storage friends remove <player>` | Remove a friend | `storage.friends.remove` |
+| `/storage friends list` | View your friends + pending friend requests | `storage.friends.list` |
+| `/storage friends deposit <player> <type> <item> [amount\|all] [hand]` | Deposit items into a friend's storage (from own storage, held item, or inventory) | `storage.friends.use` |
+| `/storage friends withdraw <player> <type> <item> [amount\|all]` | Withdraw items from a friend's storage | `storage.friends.use` |
+| `/storage friends history [page]` | View actions others did on your storage | `storage.friends.use` |
+| `/storage friends history mine [page]` | View actions you did on friends' storage | `storage.friends.use` |
+| `/storage friends settings <type> <allow|deny> [deposit|withdraw|access|all]` | Manage friend access permissions | `storage.friends.use` |
+
+### Friend Limit Permission
+| Permission | Description |
+|------------|-------------|
+| `storage.friends.max.<n>` | Direct numeric friend limit (e.g., `storage.friends.max.25`) |
 
 ## MythicMobs Storage
 
@@ -88,9 +88,10 @@ This page lists all the commands and permissions available in the Storage plugin
 | Command | Description | Permission |
 |---------|-------------|------------|
 | `/cropstorage` | Open CropStorage GUI | `storage.cropstorage.use` |
+| `/cropstorage help` | Show CropStorage help | `storage.cropstorage.use` |
 | `/cropstorage toggle` | Toggle auto-pickup for crops | `storage.cropstorage.toggle` |
 | `/cropstorage groundstore` | Toggle CropStorage ground-store mode | `storage.cropstorage.groundstore` |
-| `/cropstorage transfer <item> <player> [amount\|all]` | Transfer a crop item | `storage.cropstorage.transfer.use` |
+| `/cropstorage transfer <player> <item> [amount\|all]` | Transfer a crop item | `storage.cropstorage.transfer.use` |
 | `/cropstorage transfer multi <player>` | Open multi-transfer GUI for crop items | `storage.cropstorage.transfer.multi` |
 | `/cropstorage transfer log [player] [page]` | View crop transfer history | `storage.cropstorage.transfer.log` (own), `storage.cropstorage.transfer.log.others` (others) |
 | `/cropstorage deposit <item> [amount\|all]` | Deposit crops from inventory | `storage.cropstorage.use` |

@@ -166,7 +166,7 @@ Bằng cách tinh chỉnh các cấu hình này, bạn có thể tuỳ biến St
 
 ---
 
-## Friend Storage (`friendstorage.yml`)
+## Friend Storage (Kho Bạn Bè) (`friendstorage.yml`)
 
 Điều khiển hệ thống Friend Storage: gửi request kết bạn, giới hạn bạn bè và mở kho bạn bè.
 
@@ -186,7 +186,6 @@ settings:
 ```
 
 ### Giải thích nhanh
-- **`settings.enabled`**: bật/tắt toàn bộ Friend Storage.
 - **`settings.allow_offline_access`**: nếu `true`, cho phép dùng `/storage friends deposit` và `/storage friends withdraw` khi chủ kho offline.
 - **`settings.max_friends_default`**: giới hạn bạn bè mặc định. Có thể override bằng permission `storage.friends.max.<n>`.
 - **`settings.request_expire_seconds`**: thời gian hết hạn request. `0` = không bao giờ hết hạn.

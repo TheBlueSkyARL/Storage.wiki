@@ -42,8 +42,19 @@ Host automated server-wide events right from the plugin.
 - **Double Drop Events**: Global multipliers for all mined resources.
 - **Community Events**: Work together towards a global mining goal.
 
+### 7. Friends System
+A feature that lets you and your friends interact with each other’s virtual storage without using `Transfer`.
+- Deposit/withdraw items into your friend’s Storage and vice versa.
+- Manage permissions (allow/deny deposit/withdraw/access).
+- Supports all 3 storages: Storage / MythicStorage / CropStorage.
+
+### 8. Transfer System
+Lets you send your stored resources to other players.
+- Supports 2 modes: single transfer and multi-transfer.
+- Includes transfer logs/history.
+
 ## System Requirements & Compatibility
-- **Minecraft Versions**: 1.8.x - 1.21.x
+- **Minecraft Versions**: 1.8.x - 26.1.2
 - **Folia Support**: Fully compatible!
 - **Soft Dependencies**: PlaceholderAPI, WorldGuard, MythicMobs, LuckPerms, MMOItems, MythicLib, PlayerPoints, Vault.
 
